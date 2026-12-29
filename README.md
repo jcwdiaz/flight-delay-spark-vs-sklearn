@@ -43,6 +43,8 @@ The training times and Spark results come from the original cluster run. The dat
 
 Python, PySpark (MLlib), scikit-learn, Pandas, Google Cloud Dataproc, HDFS, Matplotlib
 
+Built with AI assistance (Claude).
+
 ## Author
 
 Juan-Carlos Diaz | [LinkedIn](https://linkedin.com/in/jcwonder)
